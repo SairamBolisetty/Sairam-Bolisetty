@@ -1,5 +1,5 @@
 # 💫 About Me:
-Name: Sai Ram Bolisetty<br>Title/Role: Quality Assurance Engineer (Automation QA)<br>Tagline: "Automation QA Engineer | 3.7+ years building test frameworks with Playwright, Selenium & Robot Framework"<br>Location: Hyderabad,India<br> Bio / Summary<br>Results-driven Automation QA Engineer with 3.7+ years of experience in test automation framework design and system integration testing.<br>Skilled in Playwright (JS), Robot Framework (Python), and Selenium (Java).<br>Passionate about AI-driven testing and building automation frameworks from scratch.
+Name: Sai Ram Bolisetty<br>Title/Role: Software Quality Engineer (Automation QA)<br>Tagline: "Automation QA Engineer | 3.7+ years building test frameworks with Playwright, Selenium & Robot Framework"<br>Location: Hyderabad,India<br> Bio / Summary<br>Results-driven Automation QA Engineer with 3.7+ years of experience in test automation framework design and system integration testing.<br>Skilled in Playwright (JS), Robot Framework (Python), and Selenium (Java).<br>Passionate about AI-driven testing and building automation frameworks from scratch.
 
 
 ## 🌐 Socials:
